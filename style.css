@@ -80,7 +80,7 @@ footer img{height:44px;margin:0 auto 14px}footer p{letter-spacing:.06em;font-wei
 @media(max-width:1100px){.hi{display:none}}
 @media(max-width:900px){.grid,.tiles{grid-template-columns:repeat(2,1fr)}.cats{justify-content:flex-start}}
 @media(max-width:700px){
- .banner.short img{height:300px;object-position:center 72%}
+ .banner.short img{height:480px;object-position:center top}
  .list h1{font-size:1.7rem}.sel{display:none}.bar h2{font-size:1.2rem}
  .cp-in{font-size:.75rem}.cp-nav,.cp-c,.cp-x,.cp-t i{display:none}.cp-t{padding:8px 14px}
  .util{padding:10px 14px;font-size:.75rem;gap:20px}
