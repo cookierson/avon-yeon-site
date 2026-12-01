@@ -7,7 +7,7 @@ const P=[
 ["blush","Yeon Glow Inseparáveis",44.90],
 ["balm-azul","Balm Labial Yeon Charm Amizade",24.90],
 ["balm-lilas","Balm Labial Yeon Charm Identidade",24.90],
-["kit-chaveiro","Kit Chaveiro Yeon",34.90],
+["kit-chaveiro","Kit Lucky Charms Yeon",34.90],
 ["sacola","Sacola de Presente Avon Yeon",19.90],
 ["necessaire","Necessaire Yeon Sempre Eu",null]];
 const f=v=>"R$ "+v.toFixed(2).replace(".",",");
