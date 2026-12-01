@@ -1,14 +1,14 @@
 const P=[
-["paleta","Paleta de Sombras Yeon 4 cores",59.90],
-["mascara","Máscara para Cílios Yeon",39.90],
-["gloss","Gloss Labial Yeon",29.90],
-["balm-rosa","Balm Labial Charm Yeon Rosa",24.90],
-["florescer","Paleta de Sombras Yeon Florescer",54.90],
-["blush","Blush Compacto Yeon",44.90],
-["balm-azul","Balm Labial Charm Yeon Azul",24.90],
-["balm-lilas","Balm Labial Charm Yeon Lilás",24.90],
+["paleta","Paleta de Sombras Yeon Collect Conexão",59.90],
+["mascara","Máscara para Cílios Lash Charm",39.90],
+["gloss","Gloss Labial Avon Yeon",29.90],
+["balm-rosa","Balm Labial Yeon Charm Autoestima",24.90],
+["florescer","Paleta de Sombras Yeon Collect Florescer",54.90],
+["blush","Yeon Glow Inseparáveis",44.90],
+["balm-azul","Balm Labial Yeon Charm Amizade",24.90],
+["balm-lilas","Balm Labial Yeon Charm Identidade",24.90],
 ["kit-chaveiro","Kit Chaveiro Yeon",34.90],
-["sacola","Sacola Presente Yeon",19.90],
+["sacola","Sacola de Presente Avon Yeon",19.90],
 ["necessaire","Necessaire Yeon Sempre Eu",null]];
 const f=v=>"R$ "+v.toFixed(2).replace(".",",");
 function render(el,max){
