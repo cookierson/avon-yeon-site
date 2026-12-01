@@ -4,7 +4,7 @@ const P=[
 ["gloss","Gloss Labial Avon Yeon",29.90],
 ["balm-rosa","Balm Labial Yeon Charm Autoestima",24.90],
 ["florescer","Paleta de Sombras Yeon Collect Florescer",54.90],
-["blush","Yeon Glow Inseparáveis",44.90],
+["blush","Duo Blush & Iluminador Yeon Glow Inseparáveis",44.90],
 ["balm-azul","Balm Labial Yeon Charm Amizade",24.90],
 ["balm-lilas","Balm Labial Yeon Charm Identidade",24.90],
 ["kit-chaveiro","Kit Lucky Charms Yeon",34.90],
