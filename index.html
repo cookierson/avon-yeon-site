@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Avon Yeon — Lançamento</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body data-p="h">
+<div id="hd"></div>
+
+<section class="banner">
+<a href="produtos.html"><picture>
+<source media="(max-width:700px)" srcset="img/banner-mobile.jpg">
+<img src="img/banner-desktop.jpg" alt="Avon Yeon — Do seu jeito, na sua fase. Lançamento">
+</picture></a>
+<span class="arr l">‹</span><span class="arr r">›</span>
+<div class="dots"><b>●</b> ● ● ●</div>
+</section>
+
+<section class="wrap">
+<h2>Conheça a linha Yeon</h2>
+<p class="sub">Uma nova fase, infinitas formas de ser você.</p>
+<div class="grid" id="g"></div>
+<a class="cta" href="produtos.html">Ver todos os produtos</a>
+</section>
+
+<section class="wrap" style="padding-top:0">
+<h2 style="text-align:left">compre por categoria</h2>
+<div class="tiles">
+<div class="tile" style="background:var(--pink2);color:#fff">olhos</div>
+<div class="tile" style="background:var(--yellow)">lábios</div>
+<div class="tile" style="background:var(--blue)">rosto</div>
+<div class="tile" style="background:var(--lilac);color:#fff">acessórios</div>
+</div>
+</section>
+<footer><img src="img/logo.png" alt="Avon"><p>PROJETO DE GRADUAÇÃO UNITAU - AVON YEON - SITE ILUSTRATIVO</p></footer>
+<script src="header.js"></script>
+<script src="produtos.js"></script>
+<script>render(document.getElementById("g"),4)</script>
+</body></html>
