@@ -7,7 +7,7 @@ function header(active){
  <div class="hdr"><a href="index.html"><img class="logo" src="img/logo.png" alt="Avon"></a>
  <div class="search"><span>o que está buscando hoje?</span><i></i></div>
  <span class="hi"><small>olá!</small>entrar agora</span><span class="hi"><small>entrega</small>Informe seu CEP</span><span class="hi"><small>aproveitar</small>cashback</span>
- <span class="ic">♡</span><span class="ic">🛍<b id="n">0</b></span></div>
+ <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.600-7 10-7 10z"/></svg></span><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b id="n">0</b></span></div>
  <div class="cats"><span class="fr">avon friday</span>${cats.map(c=>`<span>${c}</span>`).join("")}<a href="produtos.html"${active=="p"?' class="on"':''}>lançamentos</a><span>presentes</span><span>marcas</span></div>
  </div>`;
 }
